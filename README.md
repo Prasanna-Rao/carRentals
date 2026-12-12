@@ -35,17 +35,17 @@ They appear on the Home fleet section, full Cars page, filters, comparison table
 
 ### Contact — the number you supplied
 
-The public mobile number is **9657469781**. It appears in the desktop header, Contact page, WhatsApp and phone links, and footer. Set in `src/App.jsx` as:
+The public mobile number is **9130932671**. It appears in the desktop header, Contact page, WhatsApp and phone links, and footer. Set in `src/App.jsx` as:
 
 ```js
 const CONTACT_CONFIG = {
-  whatsapp: '919657469781', // country code for wa.me
+  whatsapp: '919130932671', // country code for wa.me
   email: '',                // enter a verified business email if needed
-  phone: '9657469781'
+  phone: '9130932671'
 };
 ```
 
-WhatsApp enquiry actions pre-address that number; tap-to-call uses `tel:+919657469781`. **Please confirm this number is activated for WhatsApp** before publishing. Email is still deliberately unconfigured; don't put an invented email address in the site.
+WhatsApp enquiry actions pre-address that number; tap-to-call uses `tel:+919130932671`. **Please confirm this number is activated for WhatsApp** before publishing. Email is still deliberately unconfigured; don't put an invented email address in the site.
 
 ### New multi-temple trip planner
 
